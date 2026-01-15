@@ -1,0 +1,1504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MMSSS - Morang Model Residential Secondary School | Excellence in Education</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-color: #1a472a;
+            --secondary-color: #d4af37;
+            --accent-color: #2d5a3d;
+            --light-bg: #f5f7fa;
+            --text-dark: #2c3e50;
+            --text-light: #7f8c8d;
+            --news-color: #e74c3c;
+            --help-color: #3498db;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            overflow-x: hidden;
+            background-color: #f8f9fa;
+        }
+
+        /* Navbar */
+        nav {
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--accent-color) 100%);
+            padding: 1rem 2rem;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 12px rgba(26, 71, 42, 0.2);
+        }
+
+        .navbar-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo-section {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .school-logo {
+            width: 60px;
+            height: 60px;
+            background: white;
+            border-radius: 50%;
+            padding: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+            border: 2px solid var(--secondary-color);
+        }
+
+        .school-logo img {
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        .school-info h1 {
+            color: white;
+            font-size: 1.4rem;
+            font-weight: 800;
+            letter-spacing: 0.5px;
+        }
+
+        .school-info p {
+            color: #e0e0e0;
+            font-size: 0.9rem;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s;
+            padding: 0.5rem 0;
+            position: relative;
+        }
+
+        .nav-links a:hover {
+            color: var(--secondary-color);
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--secondary-color);
+            transition: width 0.3s;
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                gap: 1.2rem;
+                font-size: 0.9rem;
+            }
+        }
+
+        /* News Section */
+        .news-banner {
+            background: linear-gradient(135deg, var(--news-color) 0%, #c0392b 100%);
+            color: white;
+            padding: 1rem 2rem;
+            margin: 0 auto;
+            text-align: center;
+            animation: pulse 2s infinite;
+            box-shadow: 0 4px 12px rgba(231, 76, 60, 0.3);
+            position: relative;
+            overflow: hidden;
+            cursor: pointer;
+        }
+
+        .news-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+        }
+
+        .news-icon {
+            font-size: 1.8rem;
+            animation: bounce 2s infinite;
+        }
+
+        .news-text {
+            font-size: 1.2rem;
+            font-weight: 600;
+        }
+
+        .news-highlight {
+            background: rgba(255, 255, 255, 0.2);
+            padding: 0.5rem 1.5rem;
+            border-radius: 50px;
+            font-weight: 700;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+        }
+
+        @keyframes pulse {
+            0% { box-shadow: 0 4px 12px rgba(231, 76, 60, 0.3); }
+            50% { box-shadow: 0 4px 20px rgba(231, 76, 60, 0.5); }
+            100% { box-shadow: 0 4px 12px rgba(231, 76, 60, 0.3); }
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-5px); }
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(26, 71, 42, 0.9), rgba(45, 90, 61, 0.9)), url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?ixlib=rb-1.2.1&auto=format&fit=crop&w=1600&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 6rem 2rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-content {
+            max-width: 1000px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-logo {
+            width: 140px;
+            height: 140px;
+            margin: 0 auto 2rem;
+            background: white;
+            border-radius: 50%;
+            padding: 12px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+            border: 3px solid var(--secondary-color);
+            animation: float 6s ease-in-out infinite;
+        }
+
+        .hero-logo img {
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        .hero h1 {
+            font-size: 3.8rem;
+            font-weight: 900;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3);
+            line-height: 1.2;
+        }
+
+        .hero-subtitle {
+            font-size: 1.5rem;
+            margin-bottom: 2rem;
+            opacity: 0.95;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .hero-badges {
+            display: flex;
+            justify-content: center;
+            gap: 2.5rem;
+            margin: 2rem 0;
+            flex-wrap: wrap;
+        }
+
+        .badge {
+            background: rgba(255, 255, 255, 0.15);
+            padding: 1.2rem 2rem;
+            border-radius: 12px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            min-width: 160px;
+            transition: transform 0.3s;
+        }
+
+        .badge:hover {
+            transform: translateY(-5px);
+        }
+
+        .badge-title {
+            font-size: 0.95rem;
+            opacity: 0.85;
+            margin-bottom: 0.5rem;
+        }
+
+        .badge-value {
+            font-size: 1.6rem;
+            font-weight: 800;
+            color: var(--secondary-color);
+        }
+
+        .cta-button {
+            background: var(--secondary-color);
+            color: var(--primary-color);
+            padding: 1.2rem 3rem;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            font-weight: 800;
+            cursor: pointer;
+            margin-top: 2rem;
+            transition: all 0.3s;
+            box-shadow: 0 6px 20px rgba(212, 175, 55, 0.4);
+            letter-spacing: 0.5px;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(212, 175, 55, 0.5);
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-15px); }
+            100% { transform: translateY(0px); }
+        }
+
+        /* Section Styling */
+        section {
+            padding: 5rem 2rem;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        section.alt {
+            background: var(--light-bg);
+            border-radius: 20px;
+            margin: 2rem auto;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        section h2 {
+            font-size: 2.8rem;
+            font-weight: 900;
+            color: var(--primary-color);
+            margin-bottom: 3rem;
+            text-align: center;
+            position: relative;
+            padding-bottom: 1.5rem;
+        }
+
+        section h2::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 120px;
+            height: 5px;
+            background: var(--secondary-color);
+            border-radius: 2px;
+        }
+
+        .intro-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+            margin-bottom: 2rem;
+        }
+
+        .intro-text h3 {
+            color: var(--primary-color);
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            font-weight: 800;
+        }
+
+        .intro-text p {
+            color: var(--text-light);
+            margin-bottom: 1.5rem;
+            line-height: 1.8;
+            font-size: 1.1rem;
+        }
+
+        .intro-image {
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 20px 50px rgba(26, 71, 42, 0.2);
+            height: 450px;
+            position: relative;
+        }
+
+        .intro-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s;
+        }
+
+        .intro-image:hover img {
+            transform: scale(1.05);
+        }
+
+        /* Mission & Vision */
+        .mission-vision {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            margin-top: 2rem;
+        }
+
+        .mission-card, .vision-card {
+            background: white;
+            padding: 3rem;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            border-left: 6px solid var(--secondary-color);
+            transition: transform 0.3s;
+        }
+
+        .mission-card:hover, .vision-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .mission-card h3, .vision-card h3 {
+            color: var(--primary-color);
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            font-weight: 800;
+        }
+
+        .mission-card p, .vision-card p {
+            color: var(--text-light);
+            line-height: 1.8;
+            font-size: 1.05rem;
+        }
+
+        /* Question Mark Help Box */
+        .help-box-container {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            z-index: 1000;
+        }
+
+        .help-box {
+            width: 70px;
+            height: 70px;
+            background: var(--help-color);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 2.5rem;
+            font-weight: bold;
+            cursor: pointer;
+            box-shadow: 0 6px 20px rgba(52, 152, 219, 0.5);
+            transition: all 0.3s;
+            animation: pulse-help 2s infinite;
+        }
+
+        .help-box:hover {
+            transform: scale(1.1);
+            box-shadow: 0 8px 25px rgba(52, 152, 219, 0.7);
+        }
+
+        .help-content {
+            position: absolute;
+            bottom: 80px;
+            right: 0;
+            width: 300px;
+            background: white;
+            border-radius: 15px;
+            padding: 2rem;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+            display: none;
+            border-top: 5px solid var(--help-color);
+        }
+
+        .help-content.show {
+            display: block;
+            animation: fadeInUp 0.4s;
+        }
+
+        .help-content h3 {
+            color: var(--help-color);
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+        }
+
+        .help-content p {
+            color: var(--text-light);
+            margin-bottom: 1.5rem;
+            line-height: 1.6;
+        }
+
+        .help-contact {
+            background: #f8f9fa;
+            padding: 1rem;
+            border-radius: 10px;
+            border-left: 4px solid var(--help-color);
+        }
+
+        @keyframes pulse-help {
+            0% { box-shadow: 0 6px 20px rgba(52, 152, 219, 0.5); }
+            50% { box-shadow: 0 6px 25px rgba(52, 152, 219, 0.8); }
+            100% { box-shadow: 0 6px 20px rgba(52, 152, 219, 0.5); }
+        }
+
+        /* Academics Section */
+        .programs-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2.5rem;
+            margin-top: 2rem;
+        }
+
+        .program-card {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s;
+            text-align: center;
+            border-top: 5px solid var(--secondary-color);
+        }
+
+        .program-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(26, 71, 42, 0.15);
+        }
+
+        .program-icon {
+            font-size: 3.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .program-card h4 {
+            color: var(--primary-color);
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            font-weight: 800;
+        }
+
+        .program-card p {
+            color: var(--text-light);
+            line-height: 1.6;
+        }
+
+        /* Facilities Section */
+        .facilities-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2.5rem;
+            margin-top: 2rem;
+        }
+
+        .facility-item {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            border-top: 5px solid var(--secondary-color);
+            transition: transform 0.3s;
+        }
+
+        .facility-item:hover {
+            transform: translateY(-8px);
+        }
+
+        .facility-icon {
+            font-size: 3rem;
+            margin-bottom: 1.5rem;
+            color: var(--primary-color);
+        }
+
+        .facility-item h4 {
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+            font-size: 1.4rem;
+            font-weight: 800;
+        }
+
+        .facility-item p {
+            color: var(--text-light);
+            font-size: 1rem;
+            line-height: 1.6;
+        }
+
+        /* Student Life */
+        .activities-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+            gap: 2.5rem;
+            margin-top: 2rem;
+        }
+
+        .activity-card {
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--accent-color) 100%);
+            color: white;
+            padding: 2.5rem;
+            border-radius: 20px;
+            text-align: center;
+            transition: all 0.3s;
+            cursor: pointer;
+            box-shadow: 0 10px 30px rgba(26, 71, 42, 0.2);
+        }
+
+        .activity-card:hover {
+            transform: scale(1.05);
+            box-shadow: 0 15px 40px rgba(26, 71, 42, 0.3);
+        }
+
+        .activity-icon {
+            font-size: 3.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .activity-card h4 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            font-weight: 800;
+        }
+
+        /* Features Grid */
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2.5rem;
+            margin-top: 2rem;
+        }
+
+        .feature-box {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s;
+        }
+
+        .feature-box:hover {
+            transform: translateY(-8px);
+        }
+
+        .feature-icon {
+            font-size: 3rem;
+            margin-bottom: 1.5rem;
+            color: var(--secondary-color);
+        }
+
+        .feature-box h3 {
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+            font-weight: 800;
+        }
+
+        .feature-box p {
+            color: var(--text-light);
+            line-height: 1.6;
+        }
+
+        /* Achievements */
+        .achievements-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2.5rem;
+            margin-top: 2rem;
+        }
+
+        .achievement-card {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            border-bottom: 5px solid var(--secondary-color);
+            transition: transform 0.3s;
+        }
+
+        .achievement-card:hover {
+            transform: translateY(-8px);
+        }
+
+        .achievement-icon {
+            font-size: 3.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .achievement-card h4 {
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+            font-size: 1.3rem;
+            font-weight: 800;
+        }
+
+        .achievement-card p {
+            color: var(--text-light);
+            font-size: 1rem;
+        }
+
+        /* CTA Section */
+        .cta-section {
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--accent-color) 100%);
+            color: white;
+            text-align: center;
+            padding: 5rem 2rem;
+            border-radius: 25px;
+            margin-top: 2rem;
+            box-shadow: 0 15px 40px rgba(26, 71, 42, 0.2);
+        }
+
+        .cta-section h2 {
+            color: white;
+            margin-bottom: 2rem;
+        }
+
+        .cta-section h2::after {
+            background: var(--secondary-color);
+        }
+
+        .cta-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .cta-section p {
+            font-size: 1.3rem;
+            margin-bottom: 2rem;
+            opacity: 0.95;
+            line-height: 1.8;
+        }
+
+        .contact-info {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 2rem;
+            margin: 3rem 0;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .contact-box {
+            background: rgba(255, 255, 255, 0.15);
+            padding: 2rem;
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            transition: transform 0.3s;
+        }
+
+        .contact-box:hover {
+            transform: translateY(-5px);
+        }
+
+        .contact-box strong {
+            display: block;
+            margin-bottom: 0.8rem;
+            font-size: 1.1rem;
+        }
+
+        .contact-box p {
+            font-size: 1rem;
+            margin: 0;
+        }
+
+        .contact-box a {
+            color: var(--secondary-color);
+            text-decoration: none;
+            font-weight: 700;
+        }
+
+        .contact-box a:hover {
+            text-decoration: underline;
+        }
+
+        .btn-primary {
+            background: var(--secondary-color);
+            color: var(--primary-color);
+            padding: 1.2rem 3rem;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: 800;
+            cursor: pointer;
+            transition: all 0.3s;
+            box-shadow: 0 6px 20px rgba(212, 175, 55, 0.4);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(212, 175, 55, 0.5);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--primary-color);
+            color: white;
+            padding: 4rem 2rem 2rem;
+            margin-top: 4rem;
+        }
+
+        .footer-content {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 3rem;
+            margin-bottom: 3rem;
+            text-align: left;
+        }
+
+        .footer-section h4 {
+            margin-bottom: 1.5rem;
+            color: var(--secondary-color);
+            font-size: 1.4rem;
+            font-weight: 800;
+        }
+
+        .footer-section p, .footer-section ul {
+            font-size: 1rem;
+            line-height: 1.8;
+            opacity: 0.9;
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section ul li {
+            margin-bottom: 0.8rem;
+        }
+
+        .footer-section ul li a {
+            color: white;
+            text-decoration: none;
+            transition: color 0.3s;
+            display: inline-block;
+            padding: 0.2rem 0;
+        }
+
+        .footer-section ul li a:hover {
+            color: var(--secondary-color);
+            transform: translateX(5px);
+        }
+
+        .footer-divider {
+            border-top: 1px solid rgba(255, 255, 255, 0.2);
+            padding-top: 2rem;
+            margin-top: 2rem;
+        }
+
+        .footer-bottom {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 2rem;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1.5rem;
+        }
+
+        .social-links a {
+            width: 45px;
+            height: 45px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-decoration: none;
+            transition: all 0.3s;
+            font-size: 1.3rem;
+        }
+
+        .social-links a:hover {
+            background: var(--secondary-color);
+            transform: translateY(-3px);
+        }
+
+        /* Modal for Saraswati Puja Admission */
+        .modal-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.8);
+            display: none;
+            justify-content: center;
+            align-items: center;
+            z-index: 2000;
+            animation: fadeIn 0.3s ease;
+        }
+
+        .modal-overlay.show {
+            display: flex;
+        }
+
+        .modal-content {
+            background: white;
+            padding: 3rem;
+            border-radius: 20px;
+            max-width: 500px;
+            width: 90%;
+            text-align: center;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+            animation: slideUp 0.4s ease;
+            border-top: 8px solid #ff6b6b;
+        }
+
+        .modal-icon {
+            font-size: 4rem;
+            margin-bottom: 1.5rem;
+            color: #ff6b6b;
+            animation: bounce 2s infinite;
+        }
+
+        .modal-content h3 {
+            color: var(--primary-color);
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            font-weight: 900;
+        }
+
+        .modal-content p {
+            color: var(--text-light);
+            margin-bottom: 2rem;
+            font-size: 1.1rem;
+            line-height: 1.6;
+        }
+
+        .modal-highlight {
+            background: #fff3cd;
+            padding: 1.5rem;
+            border-radius: 10px;
+            border-left: 4px solid #ffc107;
+            margin-bottom: 2rem;
+        }
+
+        .modal-highlight p {
+            color: #856404;
+            margin: 0;
+            font-weight: 600;
+        }
+
+        .modal-close {
+            background: var(--secondary-color);
+            color: var(--primary-color);
+            border: none;
+            padding: 1rem 2.5rem;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s;
+            margin-top: 1rem;
+        }
+
+        .modal-close:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(212, 175, 55, 0.4);
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .hero-subtitle {
+                font-size: 1.2rem;
+            }
+
+            .hero-badges {
+                flex-direction: column;
+                gap: 1.5rem;
+            }
+
+            .intro-grid {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .intro-image {
+                height: 300px;
+                order: -1;
+            }
+
+            .mission-vision {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .footer-bottom {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            section h2 {
+                font-size: 2.2rem;
+            }
+
+            section {
+                padding: 3rem 1.5rem;
+            }
+
+            .news-text {
+                font-size: 1rem;
+            }
+
+            .help-box-container {
+                bottom: 20px;
+                right: 20px;
+            }
+
+            .modal-content {
+                padding: 2rem;
+                margin: 1rem;
+            }
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .fade-in {
+            animation: fadeInUp 0.6s ease-out;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav>
+        <div class="navbar-content">
+            <div class="logo-section">
+                <div class="school-logo">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRW4uwaQQHX_VVmSDA3zAtqI-WKyHsvgEurog&s" alt="School Logo">
+                </div>
+                <div class="school-info">
+                    <h1>MMSSS</h1>
+                    <p>Morang Model Residential Secondary School</p>
+                </div>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#academics">Academics</a></li>
+                <li><a href="#facilities">Facilities</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- News Banner - Saraswati Puja Admission -->
+    <div class="news-banner" id="saraswatiNews">
+        <div class="news-content">
+            <div class="news-icon">🎉</div>
+            <div class="news-text">Saraswati Puja Free Admission Opening Soon!</div>
+            <div class="news-highlight">Click for Details</div>
+        </div>
+    </div>
+
+    <!-- Saraswati Puja Admission Modal -->
+    <div class="modal-overlay" id="saraswatiModal">
+        <div class="modal-content">
+            <div class="modal-icon">📚</div>
+            <h3>Saraswati Puja Free Admission</h3>
+            <p>We are excited to announce that <strong>free admissions</strong> will be available during the upcoming Saraswati Puja celebrations!</p>
+            
+            <div class="modal-highlight">
+                <p>🚨 Wait until Saraswati Puja and then apply!</p>
+            </div>
+            
+            <p><strong>Important Information:</strong></p>
+            <p>• Free admission offers valid only during Saraswati Puja period<br>
+               • Limited seats available - first come, first served<br>
+               • Special scholarships for deserving students<br>
+               • Complete admission process during the festival days</p>
+            
+            <button class="modal-close" id="closeModal">Got It!</button>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="hero-logo">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRW4uwaQQHX_VVmSDA3zAtqI-WKyHsvgEurog&s" alt="School Logo">
+            </div>
+            <h1>Morang Model Residential Secondary School</h1>
+            <p class="hero-subtitle">Excellence in Education, Character Building, and Global Leadership since 2037 B.S.</p>
+            <div class="hero-badges">
+                <div class="badge">
+                    <div class="badge-title">Established</div>
+                    <div class="badge-value">2037 B.S.</div>
+                </div>
+                <div class="badge">
+                    <div class="badge-title">Location</div>
+                    <div class="badge-value">Urlabari-6, Morang</div>
+                </div>
+                <div class="badge">
+                    <div class="badge-title">Principal</div>
+                    <div class="badge-value">M.P. Khatiwada</div>
+                </div>
+                <div class="badge">
+                    <div class="badge-title">Email</div>
+                    <div class="badge-value">morangmodel2037@gmail.com</div>
+                </div>
+            </div>
+            <button class="cta-button">Explore Our Excellence →</button>
+        </div>
+    </section>
+
+    <!-- Introduction Section -->
+    <section id="about">
+        <h2>Welcome to Our Legacy</h2>
+        <div class="intro-grid">
+            <div class="intro-text">
+                <h3>A Hub of Excellence in Morang District</h3>
+                <p>Morang Model Residential Secondary School stands as a beacon of educational excellence in the heart of Urlabari, Morang, Nepal. Since its establishment in 2037 B.S., we have been dedicating ourselves to nurturing young minds, fostering intellectual growth, and building character that shapes the leaders of tomorrow.</p>
+                <p>Our institution combines traditional values with modern educational methodologies, creating an environment where students thrive academically, athletically, and socially. With our residential facilities, we provide a comprehensive educational experience that extends beyond the classroom, preparing students for success in an increasingly complex global landscape.</p>
+                <p>Under the visionary leadership of Principal Matrika Prasad Khatiwada, MMSSS has emerged as a premier institution recognized for academic rigor, discipline, and holistic development of students.</p>
+            </div>
+            <div class="intro-image">
+                <img src="https://i.ytimg.com/vi/TG0KHzhMfY8/maxresdefault.jpg" alt="School Building">
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission & Vision -->
+    <section class="alt">
+        <h2>Our Mission & Vision</h2>
+        <div class="mission-vision">
+            <div class="mission-card">
+                <h3>🎯 Our Mission</h3>
+                <p>To provide quality education that empowers students with knowledge, skills, and values necessary for personal and professional growth. We are committed to fostering intellectual curiosity, critical thinking, and ethical leadership while maintaining the highest standards of academic excellence and character development. Our mission is to create globally conscious citizens who contribute positively to society and uphold the principles of integrity, respect, and responsibility.</p>
+            </div>
+            <div class="vision-card">
+                <h3>🌟 Our Vision</h3>
+                <p>To be recognized as a leading educational institution that sets benchmarks for academic excellence, innovation, and character building in Nepal and beyond. We envision a community of learners who are confident, compassionate, and committed to making meaningful contributions to their communities and the world. Our vision is to cultivate future leaders who think globally, act locally, and inspire positive change.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Values -->
+    <section>
+        <h2>Core Values</h2>
+        <div class="programs-grid">
+            <div class="program-card">
+                <div class="program-icon">🎓</div>
+                <h4>Academic Excellence</h4>
+                <p>We believe in rigorous academics combined with innovative teaching methods. Our curriculum is designed to challenge students and ignite their passion for learning across all disciplines.</p>
+            </div>
+            <div class="program-card">
+                <div class="program-icon">💪</div>
+                <h4>Character Development</h4>
+                <p>Building strong, ethical individuals is at the core of our philosophy. We emphasize moral values, discipline, and leadership qualities that prepare students for responsible citizenship.</p>
+            </div>
+            <div class="program-card">
+                <div class="program-icon">🌍</div>
+                <h4>Global Perspective</h4>
+                <p>In our interconnected world, we prepare students to think globally. Our curriculum includes international perspectives and opportunities for cross-cultural learning and exchange.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Academics Section -->
+    <section class="alt" id="academics">
+        <h2>Academic Programs & Curriculum</h2>
+        <div class="programs-grid">
+            <div class="program-card">
+                <div class="program-icon">📚</div>
+                <h4>Secondary Education</h4>
+                <p>Comprehensive curriculum covering Science, Mathematics, English, Social Studies, and Languages. Our secondary program emphasizes analytical thinking and subject mastery with regular assessments and personalized guidance.</p>
+            </div>
+            <div class="program-card">
+                <div class="program-icon">🔬</div>
+                <h4>Science Stream</h4>
+                <p>Advanced Science and Mathematics curriculum with state-of-the-art laboratories. Students develop practical skills through hands-on experiments, research projects, and STEM-focused learning activities.</p>
+            </div>
+            <div class="program-card">
+                <div class="program-icon">📖</div>
+                <h4>Arts & Humanities</h4>
+                <p>Comprehensive coverage of History, Geography, Civics, Economics, and Literature. Our Arts program develops critical thinking, communication skills, and cultural awareness essential for well-rounded individuals.</p>
+            </div>
+            <div class="program-card">
+                <div class="program-icon">🗣️</div>
+                <h4>Language Programs</h4>
+                <p>English medium instruction with emphasis on English language proficiency. Nepali language and cultural studies maintain students' connection to their heritage while developing bilingual competency.</p>
+            </div>
+            <div class="program-card">
+                <div class="program-icon">💻</div>
+                <h4>Technology Integration</h4>
+                <p>ICT and Computer Science courses prepare students for the digital age. We utilize technology in teaching-learning processes and provide competitive programming and coding opportunities.</p>
+            </div>
+            <div class="program-card">
+                <div class="program-icon">🎨</div>
+                <h4>Skill Development</h4>
+                <p>Life skills, vocational training, and co-curricular activities complement academics. We focus on developing confidence, communication, and practical skills essential for career readiness.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Facilities & Infrastructure -->
+    <section id="facilities">
+        <h2>World-Class Facilities & Infrastructure</h2>
+        <div class="facilities-grid">
+            <div class="facility-item">
+                <div class="facility-icon">🏫</div>
+                <h4>Modern Classrooms</h4>
+                <p>Spacious, well-lit classrooms equipped with modern teaching aids, projectors, and interactive whiteboards. Each classroom is designed to facilitate collaborative learning and individual concentration.</p>
+            </div>
+            <div class="facility-item">
+                <div class="facility-icon">🔬</div>
+                <h4>Advanced Laboratories</h4>
+                <p>Fully equipped Science laboratories (Physics, Chemistry, Biology) with modern apparatus and safety standards. Dedicated computer lab with modern computers and high-speed internet connectivity.</p>
+            </div>
+            <div class="facility-item">
+                <div class="facility-icon">📖</div>
+                <h4>Central Library</h4>
+                <p>Comprehensive library with extensive collection of textbooks, reference materials, journals, and digital resources. Quiet reading areas and digital access to online databases for research and learning.</p>
+            </div>
+            <div class="facility-item">
+                <div class="facility-icon">⚽</div>
+                <h4>Sports Facilities</h4>
+                <p>Multi-purpose playground for football, cricket, volleyball, and athletics. Basketball court, badminton hall, and indoor sports facilities promoting physical fitness and team spirit.</p>
+            </div>
+            <div class="facility-item">
+                <div class="facility-icon">🏠</div>
+                <h4>Residential Campus</h4>
+                <p>Comfortable hostel facilities with modern amenities, nutritious meals, and 24/7 supervision. Separate male and female accommodations with common areas for study and recreation.</p>
+            </div>
+            <div class="facility-item">
+                <div class="facility-icon">🍽️</div>
+                <h4>Dining Facilities</h4>
+                <p>Hygienic dining hall with wholesome, nutritious meals prepared by qualified chefs. Special dietary requirements accommodated with attention to health and nutrition standards.</p>
+            </div>
+            <div class="facility-item">
+                <div class="facility-icon">🏥</div>
+                <h4>Health & Wellness</h4>
+                <p>On-campus medical clinic with qualified nurse and emergency medical support. Regular health checkups, counseling services, and health education programs for student wellness.</p>
+            </div>
+            <div class="facility-item">
+                <div class="facility-icon">🚌</div>
+                <h4>Transportation</h4>
+                <p>Safe and reliable transportation services with well-maintained vehicles. Dedicated routes covering various areas, ensuring safe commute for day scholars and staff.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Student Life & Extracurricular Activities -->
+    <section class="alt">
+        <h2>Vibrant Student Life & Extracurriculars</h2>
+        <div class="activities-grid">
+            <div class="activity-card">
+                <div class="activity-icon">🎭</div>
+                <h4>Cultural Programs</h4>
+                <p>Annual cultural fest, dance performances, drama productions, and music competitions fostering artistic expression and cultural appreciation.</p>
+            </div>
+            <div class="activity-card">
+                <div class="activity-icon">🏆</div>
+                <h4>Sports Excellence</h4>
+                <p>Inter-school competitions, sports day events, athletics championships, and team sports developing physical fitness and leadership qualities.</p>
+            </div>
+            <div class="activity-card">
+                <div class="activity-icon">🤝</div>
+                <h4>Social Service</h4>
+                <p>Community engagement programs, environmental initiatives, and volunteer activities instilling social responsibility and compassion.</p>
+            </div>
+            <div class="activity-card">
+                <div class="activity-icon">🎯</div>
+                <h4>Clubs & Societies</h4>
+                <p>Debate club, science club, literary society, environmental club, and various student-led organizations fostering interests and hobbies.</p>
+            </div>
+            <div class="activity-card">
+                <div class="activity-icon">📡</div>
+                <h4>STEM Activities</h4>
+                <p>Science exhibitions, robotics club, coding competitions, and innovation projects encouraging technological thinking and creativity.</p>
+            </div>
+            <div class="activity-card">
+                <div class="activity-icon">🌟</div>
+                <h4>Leadership Programs</h4>
+                <p>Student council, prefect system, leadership workshops, and mentorship programs developing future leaders with vision and integrity.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements & Recognition -->
+    <section class="alt">
+        <h2>Our Achievements & Recognition</h2>
+        <div class="achievements-grid">
+            <div class="achievement-card">
+                <div class="achievement-icon">🏅</div>
+                <h4>Academic Excellence</h4>
+                <p>Consistently high pass rates in board examinations with numerous toppers. Recognition for innovative teaching practices and curriculum excellence.</p>
+            </div>
+            <div class="achievement-card">
+                <div class="achievement-icon">🥇</div>
+                <h4>Sports Championships</h4>
+                <p>Multiple inter-school championships in cricket, football, athletics, and volleyball. Produced athletes who have represented district and national competitions.</p>
+            </div>
+            <div class="achievement-card">
+                <div class="achievement-icon">🎖️</div>
+                <h4>Cultural Recognition</h4>
+                <p>Awards for cultural programs, art exhibitions, and cultural preservation initiatives. Active participation in national competitions and cultural exchange programs.</p>
+            </div>
+            <div class="achievement-card">
+                <div class="achievement-icon">🌱</div>
+                <h4>Environmental Initiatives</h4>
+                <p>Green campus certification, tree plantation drives, and environmental awareness programs. Recognition for sustainability practices and ecological conservation efforts.</p>
+            </div>
+            <div class="achievement-card">
+                <div class="achievement-icon">🤲</div>
+                <h4>Community Service</h4>
+                <p>Active participation in community development projects. Recognition from local authorities for social responsibility and community engagement initiatives.</p>
+            </div>
+            <div class="achievement-card">
+                <div class="achievement-icon">⭐</div>
+                <h4>Institutional Awards</h4>
+                <p>Recognition as one of the premier educational institutions in Morang District. Awards for infrastructure development, teacher excellence, and overall institutional performance.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section id="contact">
+        <div class="cta-section">
+            <h2>Join Our Community of Excellence</h2>
+            <div class="cta-content">
+                <p>Be part of a transformative educational journey where excellence meets compassion. At Morang Model Residential Secondary School, we're not just educating students—we're shaping the leaders and change-makers of tomorrow.</p>
+                <div class="contact-info">
+                    <div class="contact-box">
+                        <strong>📍 Location</strong>
+                        <p>Urlabari-6, Morang<br>Nepal</p>
+                    </div>
+                    <div class="contact-box">
+                        <strong>📧 Email</strong>
+                        <p><a href="mailto:morangmodel2037@gmail.com">morangmodel2037@gmail.com</a></p>
+                    </div>
+                    <div class="contact-box">
+                        <strong>👤 Principal</strong>
+                        <p>Matrika Prasad Khatiwada</p>
+                    </div>
+                    <div class="contact-box">
+                        <strong>📱 Contact</strong>
+                        <p>Telephone No:021542730</p>
+                    </div>
+                </div>
+                <button class="btn-primary">Apply for Admission Now</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Question Mark Help Box -->
+    <div class="help-box-container">
+        <div class="help-box" id="helpBox">?</div>
+        <div class="help-content" id="helpContent">
+            <h3>Need Help?</h3>
+            <p>Have questions about admissions, programs, or facilities? We're here to help you with any information you need about Morang Model Residential Secondary School.</p>
+            <div class="help-contact">
+                <p><strong>Contact us:</strong></p>
+                <p>📞 +977 9802748003</p>
+                <p>📧 morangmodel2037@gmail.com</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h4>About MMSSS</h4>
+                    <p>Morang Model Residential Secondary School is dedicated to providing world-class education and fostering holistic development of students in Morang District, Nepal since 2037 B.S.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#academics">Academics</a></li>
+                        <li><a href="#facilities">Facilities</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Information</h4>
+                    <p><strong>Email:</strong> <a href="mailto:morangmodel2037@gmail.com">morangmodel2037@gmail.com</a><br><strong>Address:</strong> Urlabari-6, Morang, Nepal<br><strong>Principal:</strong> Matrika Prasad Khatiwada</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Admission Open</h4>
+                    <p>Admissions are now open for the Saraswati Puja session 2081. Limited seats available for Science, Arts, and Commerce streams. Contact us for more details.</p>
+                </div>
+            </div>
+            <div class="footer-divider">
+                <div class="footer-bottom">
+                    <p>&copy; 2026 Morang Model Residential Secondary School. All rights reserved.</p>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/morangmodelcollege/" title="Facebook">f</a>
+                        <a href="https://www.tiktok.com/@mmrssmmc" title="Tiktok">T</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Fade-in animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('fade-in');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section').forEach(section => {
+            observer.observe(section);
+        });
+
+        // Question mark help box functionality
+        const helpBox = document.getElementById('helpBox');
+        const helpContent = document.getElementById('helpContent');
+        
+        helpBox.addEventListener('click', function() {
+            helpContent.classList.toggle('show');
+        });
+        
+        // Close help box when clicking outside
+        document.addEventListener('click', function(event) {
+            if (!helpBox.contains(event.target) && !helpContent.contains(event.target)) {
+                helpContent.classList.remove('show');
+            }
+        });
+        
+        // CTA button functionality
+        const ctaButton = document.querySelector('.cta-button');
+        ctaButton.addEventListener('click', function() {
+            window.scrollTo({
+                top: document.getElementById('contact').offsetTop,
+                behavior: 'smooth'
+            });
+        });
+        
+        // Admission button functionality
+        const admissionButton = document.querySelector('.btn-primary');
+        admissionButton.addEventListener('click', function() {
+            alert('Thank you for your interest! Please contact us at morangmodel2037@gmail.com for admission details.');
+        });
+
+        // Saraswati Puja Admission Modal
+        const saraswatiNews = document.getElementById('saraswatiNews');
+        const saraswatiModal = document.getElementById('saraswatiModal');
+        const closeModal = document.getElementById('closeModal');
+
+        saraswatiNews.addEventListener('click', function() {
+            saraswatiModal.classList.add('show');
+        });
+
+        closeModal.addEventListener('click', function() {
+            saraswatiModal.classList.remove('show');
+        });
+
+        // Close modal when clicking outside
+        saraswatiModal.addEventListener('click', function(event) {
+            if (event.target === saraswatiModal) {
+                saraswatiModal.classList.remove('show');
+            }
+        });
+
+        // Close modal with Escape key
+        document.addEventListener('keydown', function(event) {
+            if (event.key === 'Escape') {
+                saraswatiModal.classList.remove('show');
+            }
+        });
+    </script>
+</body>
+</html>
